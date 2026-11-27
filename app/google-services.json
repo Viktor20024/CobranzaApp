@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291618658490",
+    "project_id": "cobranza-59f79",
+    "storage_bucket": "cobranza-59f79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291618658490:android:766f0b733e65b7f9edca83",
+        "android_client_info": {
+          "package_name": "com.example.cobranza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaXOa0pnAjSntAEoYzkBT6mL6uEQinPWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
